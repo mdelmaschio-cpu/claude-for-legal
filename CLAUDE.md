@@ -9,7 +9,11 @@ agents, hooks), plugin metadata, or cookbook config — not application code.
 
 ```
 .claude-plugin/marketplace.json   # the marketplace manifest — one entry per plugin
-<plugin>/                         # 12 first-party plugins (commercial-legal, privacy-legal, ...)
+<plugin>/                         # 12 first-party plugins:
+                                  #   ai-governance-legal, commercial-legal, corporate-legal,
+                                  #   employment-legal, ip-legal, law-student, legal-builder-hub,
+                                  #   legal-clinic, litigation-legal, privacy-legal,
+                                  #   product-legal, regulatory-legal
   .claude-plugin/plugin.json      # plugin manifest (name, version, description, author)
   .mcp.json                       # MCP servers the plugin connects to
   CLAUDE.md                       # practice-profile TEMPLATE (see "Plugin CLAUDE.md" below)
@@ -23,6 +27,8 @@ managed-agent-cookbooks/<name>/   # CMA agent.yaml + subagents/ + steering-examp
 scripts/                          # validate.py, lint-tool-scope.py, orchestrate.py,
                                   # deploy-managed-agent.sh, test-cookbooks.sh
 references/                       # shared templates (company-profile, dashboard)
+QUICKSTART.md                     # 60-second install guide for Claude Code + Cowork
+CONNECTORS.md                     # Research MCP connectors (CourtListener, Westlaw, etc.)
 ```
 
 ## Validation — run before opening a PR
